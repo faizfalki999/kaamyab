@@ -1,0 +1,7 @@
+parts/
+build/
+practice/
+*.exe
+__pycache__/
+app/engine/
+tests/private.txt

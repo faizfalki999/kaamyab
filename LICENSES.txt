@@ -1,0 +1,11 @@
+Kaamyab uses these free parts:
+
+Python 3.12            Python Software Foundation License   python.org (licence text in python\LICENSE.txt)
+llama.cpp              MIT                                  github.com/ggml-org/llama.cpp (Copyright (c) 2023-2026 The ggml authors)
+LLVM OpenMP runtime    Apache 2.0 with LLVM exceptions      text in engine\
+pypdf                  BSD 3-Clause                         github.com/py-pdf/pypdf (licence text in lib\)
+Microsoft C++ runtime  Microsoft Software License            msvcp140.dll, vcruntime140.dll, vcruntime140_1.dll
+Microsoft WebView2     BSD-style                            text in window\LICENSE.txt
+Hanken Grotesk         SIL Open Font License 1.1            github.com/marcologous/hanken-grotesk
+Writing guide          MIT, Copyright (c) 2025 Siqi Chen    text in skills\human-writing\
+Qwen3.5 models         Apache 2.0, Alibaba Cloud            downloaded on first use from huggingface.co/unsloth
